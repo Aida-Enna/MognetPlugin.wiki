@@ -4,4 +4,4 @@
 2. Place the `MognetPlugin.dll` inside your ACT folder;
 3. Open ACT, go to `Plugins` tab:
 
-![](http://imgur.com/a/aHb2M)
+![](https://cdn.discordapp.com/attachments/227265726937956352/335945556943831041/1.png)
