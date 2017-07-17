@@ -68,4 +68,4 @@ _Image 7: Token sent by Mognet Bot after using !create-token command_
 _Image 8: The setup is done! Paste the token and click in Apply_
 
 
-And that's it! The setup is done. Everytime you finish a fight, the `plugin` will send automatically the parse to the `bot`, which will post the parse based on which `token` you assigned to it. Have fun, good raids! May your parses be always the best :)
+And that's it! The setup is done. Everytime you finish a fight, the `plugin` will send automatically the parse to the `bot`, which will post the parse based on which `token` you assigned to it. [You may also want to change the default name "YOU"](https://github.com/castanhob/MognetPlugin/wiki/How-to-change-the-default-%22YOU%22-character-name-and-make-the-bot-print-your-real-one). Have fun, good raids! May your parses be always the best :)
