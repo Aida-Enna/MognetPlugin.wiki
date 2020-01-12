@@ -4,7 +4,7 @@ The steps below were written to help you to install the `Mognet Plugin` on ACT a
 
 # Step 1: Install the Plugin (Mognet Plugin)
 
-1. Get the latest version of the ACT Mognet Plugin [here](https://github.com/castanhob/MognetPlugin/releases);
+1. Get the latest version of the ACT Mognet Plugin [here](https://github.com/Aida-Enna/MognetPlugin/releases);
 
 2. Place the `MognetPlugin.dll` inside your ACT folder;
 
